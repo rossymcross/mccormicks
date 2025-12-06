@@ -1,0 +1,289 @@
+{
+  "metadata": {
+    "auditDate": "2024-12",
+    "source": "https://www.mccormicksgarage.co.uk/",
+    "designSystemVersion": "legacy",
+    "overallAssessment": "Dated template-based design requiring full modernization"
+  },
+
+  "palette": {
+    "primary": {
+      "black": {
+        "hex": "#000000",
+        "rgb": "rgb(0, 0, 0)",
+        "usage": "Primary background color throughout site"
+      },
+      "darkGray": {
+        "hex": "#1a1a1a",
+        "rgb": "rgb(26, 26, 26)",
+        "usage": "Secondary background, content areas"
+      }
+    },
+    "secondary": {
+      "white": {
+        "hex": "#FFFFFF",
+        "rgb": "rgb(255, 255, 255)",
+        "usage": "Primary text, logo text"
+      },
+      "offWhite": {
+        "hex": "#F5F5F5",
+        "rgb": "rgb(245, 245, 245)",
+        "usage": "Body text, secondary content"
+      }
+    },
+    "accent": {
+      "yellow": {
+        "hex": "#FFD700",
+        "rgb": "rgb(255, 215, 0)",
+        "usage": "Headings, highlights, CTA text"
+      },
+      "cyan": {
+        "hex": "#00CED1",
+        "rgb": "rgb(0, 206, 209)",
+        "usage": "Section banners, accent bars"
+      },
+      "lightBlue": {
+        "hex": "#87CEEB",
+        "rgb": "rgb(135, 206, 235)",
+        "usage": "Banner backgrounds, section dividers"
+      }
+    },
+    "brand": {
+      "bmwRed": {
+        "hex": "#E30613",
+        "rgb": "rgb(227, 6, 19)",
+        "usage": "Logo racing stripe (leftmost)"
+      },
+      "bmwBlue": {
+        "hex": "#003F87",
+        "rgb": "rgb(0, 63, 135)",
+        "usage": "Logo racing stripe (middle)"
+      },
+      "bmwLightBlue": {
+        "hex": "#009FE3",
+        "rgb": "rgb(0, 159, 227)",
+        "usage": "Logo racing stripe (rightmost)"
+      }
+    },
+    "modernizationSuggestions": {
+      "recommendedPrimary": "#1E3A5F",
+      "recommendedSecondary": "#2D5A87", 
+      "recommendedAccent": "#F7B731",
+      "recommendedSuccess": "#20BF6B",
+      "recommendedError": "#EB3B5A",
+      "note": "Preserve brand recognition with BMW-style stripes but update overall palette to be more professional and accessible"
+    }
+  },
+
+  "typography": {
+    "headings": {
+      "fontFamily": "System fonts (appears to be image-based in many areas)",
+      "note": "Most headings are actually images with baked-in text - not accessible",
+      "observedStyles": {
+        "h1": {
+          "color": "#FFD700",
+          "fontWeight": "bold",
+          "textTransform": "none"
+        },
+        "h2": {
+          "color": "#00CED1",
+          "fontWeight": "bold",
+          "textTransform": "none"
+        }
+      }
+    },
+    "body": {
+      "fontFamily": "Sans-serif (default system fonts)",
+      "fontSize": "Approximately 16px base",
+      "lineHeight": "Appears to be 1.4-1.6",
+      "color": "#FFFFFF on dark backgrounds"
+    },
+    "navigation": {
+      "type": "IMAGE-BASED (critical accessibility issue)",
+      "fontFamily": "N/A - text baked into images",
+      "recommendation": "Replace with actual HTML text"
+    },
+    "modernizationSuggestions": {
+      "headingFont": "Montserrat, Oswald, or Bebas Neue for impact",
+      "bodyFont": "Open Sans, Lato, or Source Sans Pro for readability",
+      "note": "Use actual web fonts, not image text"
+    }
+  },
+
+  "components": {
+    "buttons": {
+      "current": {
+        "existence": "No styled button components observed",
+        "note": "CTAs are text links or images, no proper buttons"
+      },
+      "modernizationSuggestions": {
+        "primary": {
+          "backgroundColor": "#F7B731",
+          "textColor": "#1E3A5F",
+          "borderRadius": "4px",
+          "padding": "12px 24px",
+          "fontWeight": "600"
+        },
+        "secondary": {
+          "backgroundColor": "transparent",
+          "textColor": "#F7B731",
+          "border": "2px solid #F7B731",
+          "borderRadius": "4px"
+        }
+      }
+    },
+    "navigation": {
+      "current": {
+        "type": "Horizontal image-based menu",
+        "responsive": false,
+        "accessible": false,
+        "hoverState": "Image swap (normal/hover images)"
+      },
+      "modernizationSuggestions": {
+        "type": "Responsive hamburger menu with text links",
+        "mobileBreakpoint": "768px",
+        "includeDropdowns": true
+      }
+    },
+    "cards": {
+      "current": {
+        "existence": "No card components observed",
+        "note": "Content displayed as plain text blocks"
+      },
+      "modernizationSuggestions": {
+        "backgroundColor": "#1a1a1a",
+        "borderRadius": "8px",
+        "boxShadow": "0 4px 6px rgba(0, 0, 0, 0.3)",
+        "padding": "24px"
+      }
+    },
+    "sectionBanners": {
+      "current": {
+        "backgroundColor": "Gradient from #87CEEB to #00CED1",
+        "textColor": "#000000 or #1a1a1a",
+        "borderRadius": "0 (sharp edges)",
+        "width": "~80% of container"
+      }
+    },
+    "forms": {
+      "current": {
+        "existence": "No forms on the website",
+        "note": "Critical gap - no contact form, booking form, or quote request"
+      },
+      "modernizationSuggestions": {
+        "inputBackground": "#2a2a2a",
+        "inputBorder": "1px solid #444",
+        "inputBorderFocus": "1px solid #F7B731",
+        "inputBorderRadius": "4px",
+        "labelColor": "#FFFFFF"
+      }
+    }
+  },
+
+  "spacing": {
+    "current": {
+      "note": "Inconsistent spacing throughout",
+      "containerWidth": "Variable, not standardized"
+    },
+    "modernizationSuggestions": {
+      "baseUnit": "8px",
+      "scale": [8, 16, 24, 32, 48, 64, 96],
+      "containerMaxWidth": "1200px",
+      "containerPadding": "24px"
+    }
+  },
+
+  "borderRadius": {
+    "current": {
+      "style": "Mostly sharp/square (0px)",
+      "exceptions": "Some rounded corners on banner elements"
+    },
+    "modernizationSuggestions": {
+      "small": "4px",
+      "medium": "8px",
+      "large": "16px",
+      "pill": "9999px"
+    }
+  },
+
+  "shadows": {
+    "current": {
+      "existence": "Minimal shadow usage",
+      "logoShadow": "Drop shadow on main logo text"
+    },
+    "modernizationSuggestions": {
+      "small": "0 2px 4px rgba(0, 0, 0, 0.2)",
+      "medium": "0 4px 8px rgba(0, 0, 0, 0.3)",
+      "large": "0 8px 16px rgba(0, 0, 0, 0.4)"
+    }
+  },
+
+  "breakpoints": {
+    "current": {
+      "responsive": false,
+      "note": "Site does not appear to have responsive breakpoints"
+    },
+    "modernizationSuggestions": {
+      "mobile": "320px",
+      "tablet": "768px",
+      "desktop": "1024px",
+      "wide": "1440px"
+    }
+  },
+
+  "brandAssets": {
+    "logo": {
+      "description": "McCormick's Garage Newtownards with BMW M-style racing stripes",
+      "colors": ["#E30613", "#003F87", "#009FE3"],
+      "style": "3D metallic text effect with italic 'Garage' script",
+      "recommendation": "Preserve brand recognition but create flat/modern version for web"
+    },
+    "imagery": {
+      "heroImage": "Photo of garage front with physical signage",
+      "style": "Photography-based, showing actual premises",
+      "recommendation": "Keep authenticity but improve image quality and add more photos"
+    }
+  },
+
+  "accessibilityIssues": {
+    "colorContrast": {
+      "yellowOnBlack": "Needs verification - may meet AA but borderline",
+      "whiteOnBlack": "Passes WCAG AA",
+      "cyanOnBlack": "May have issues - verify"
+    },
+    "textInImages": "Critical issue - navigation and many headings are images",
+    "focusStates": "Not observed - likely missing",
+    "altText": "Many images lack proper alt text"
+  },
+
+  "modernizationRoadmap": {
+    "phase1": {
+      "priority": "Critical",
+      "actions": [
+        "Replace image-based navigation with HTML/CSS",
+        "Implement responsive design",
+        "Add proper font loading",
+        "Fix color contrast issues"
+      ]
+    },
+    "phase2": {
+      "priority": "High", 
+      "actions": [
+        "Create consistent component library",
+        "Implement design tokens as CSS variables",
+        "Add proper button components",
+        "Build form styling system"
+      ]
+    },
+    "phase3": {
+      "priority": "Medium",
+      "actions": [
+        "Refine color palette for modern feel",
+        "Add micro-interactions and hover states",
+        "Implement loading states",
+        "Create dark/light mode option (if desired)"
+      ]
+    }
+  }
+}
+
